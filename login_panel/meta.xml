@@ -1,0 +1,14 @@
+<meta>
+    <info author="SeuServidor" name="Painel de Login Moderno" version="1.0.0" type="script" />
+
+    <config src="config.lua" type="shared" />
+
+    <script src="client/main.lua" type="client" cache="false" />
+    <script src="server/main.lua" type="server" cache="false" />
+
+    <file src="assets/background.png" />
+    <file src="assets/logo.png" />
+    <file src="assets/music.mp3" />
+    <file src="assets/Roboto-Bold.ttf" />
+    <file src="assets/Roboto-Regular.ttf" />
+</meta>
